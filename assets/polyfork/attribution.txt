@@ -1,0 +1,117 @@
+3D meshes by Polyfork / Lucas Martinic (https://polyfork.dev/).
+Free mesh files licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Polyfork end-product license: https://polyfork.dev/licensing
+Models used with permitted commercial game usage. Source meshes unchanged; runtime may rescale, recolor, rotate and instance models.
+
+Compact Tractor: https://polyfork.dev/asset/compact-tractor-35b84b
+Plum Tree: https://polyfork.dev/asset/plum-tree-565179
+Bamboo Grove Clump: https://polyfork.dev/asset/bamboo-grove-clump-7c747d
+Straw bale: https://polyfork.dev/asset/straw-bale-56facd
+Low Stone Wall: https://polyfork.dev/asset/low-stone-wall-8a8ea3
+Arched Foot Bridge: https://polyfork.dev/asset/arched-foot-bridge-0da34f
+Wheat Plant: https://polyfork.dev/asset/wheat-plant-7f29a1
+Farm Lantern: https://polyfork.dev/asset/farm-lantern-747dc8
+
+Fenghe v1.2 additions (unaltered source meshes, runtime transforms/rig animation only):
+Wheelbarrow by Polyfork (https://polyfork.dev/asset/wheelbarrow-0f8406), CC BY 4.0.
+Watering Can by Polyfork (https://polyfork.dev/asset/watering-can-b22758), CC BY 4.0.
+Hand Water Pump by Polyfork (https://polyfork.dev/asset/hand-water-pump-448037), CC BY 4.0.
+Grain Sack by Polyfork (https://polyfork.dev/asset/grain-sack-401d96), CC BY 4.0.
+Stream Water Wheel by Polyfork (https://polyfork.dev/asset/stream-water-wheel-ea2d68), CC BY 4.0.
+
+
+Fenghe v1.3 additions (source meshes unmodified; runtime placement, scale, animation):
+Wooden Barrel by Polyfork (https://polyfork.dev/asset/wooden-barrel-6afab0), CC BY 4.0
+Split-Log Bench by Polyfork (https://polyfork.dev/asset/split-log-bench-289780), CC BY 4.0
+Kete Reed Basket by Polyfork (https://polyfork.dev/asset/kete-reed-basket-6ca36c), CC BY 4.0
+Farm Dog by Polyfork (https://polyfork.dev/asset/farm-dog-723730), CC BY 4.0
+
+Fenghe 1.4: unmodified GLB meshes; runtime scaling, skeletal animation, instancing and weather shading.
+Farmer by Polyfork (https://polyfork.dev/asset/farmer-363820), CC BY 4.0
+Farmer by Polyfork (https://polyfork.dev/asset/farmer-304a43), CC BY 4.0
+Oak Tree by Polyfork (https://polyfork.dev/asset/oak-tree-50ee7c), CC BY 4.0
+Birch Tree by Polyfork (https://polyfork.dev/asset/birch-tree-181b33), CC BY 4.0
+Grass tuft by Polyfork (https://polyfork.dev/asset/grass-tuft-62e90c), CC BY 4.0
+
+Japanese Maple by Polyfork (https://polyfork.dev/asset/japanese-maple-d2fb29), CC BY 4.0
+Olive Tree by Polyfork (https://polyfork.dev/asset/olive-tree-3cb4a4), CC BY 4.0
+Native canopy clips played on near trees. Selected maple leaves tinted copper at runtime.
+
+
+v2.0 additions (source meshes unmodified; runtime placement, scale, rotor & skeletal animation):
+Upgradeable Assembly Workbench by Polyfork (https://polyfork.dev/asset/upgradeable-assembly-workbench-a18ff3), CC BY 4.0
+Grain Silo by Polyfork (https://polyfork.dev/asset/grain-silo-58ca67), CC BY 4.0
+Ore Chute and Bin by Polyfork (https://polyfork.dev/asset/ore-chute-and-bin-8375ac), CC BY 4.0
+Survey Drone by Polyfork (https://polyfork.dev/asset/survey-drone-7c71f9), CC BY 4.0
+Companion Drone by Polyfork (https://polyfork.dev/asset/companion-drone-1d073f), CC BY 4.0
+Pigeon by Polyfork (https://polyfork.dev/asset/pigeon-base), CC BY 4.0
+
+v2.7.1 batch-1 Song-style garden additions (source meshes unmodified; runtime scale, low-saturation tint, tick animation):
+Weeping Willow by Polyfork (https://polyfork.dev/asset/weeping-willow-55e38c), CC BY 4.0
+Orchard Peach Tree by Polyfork (https://polyfork.dev/asset/orchard-peach-tree-d20545), CC BY 4.0
+Taihu Scholar Rock by Polyfork (https://polyfork.dev/asset/taihu-scholar-rock-ccc7d3), CC BY 4.0
+Twisted Pine on a Rock by Polyfork (https://polyfork.dev/asset/twisted-pine-on-a-525dc7), CC BY 4.0
+Tsukubai Stone Basin by Polyfork (https://polyfork.dev/asset/tsukubai-stone-basin-677586), CC BY 4.0
+Azalea Bush by Polyfork (https://polyfork.dev/asset/azalea-bush-7bb14d), CC BY 4.0
+Wattle Fence Run by Polyfork (https://polyfork.dev/asset/wattle-fence-run-703830), CC BY 4.0
+Bronze Lamp Stand by Polyfork (https://polyfork.dev/asset/bronze-lamp-stand-59b9d2), CC BY 4.0
+
+v2.7.2 batch-2 Song-style farmstead & user-pick additions (source meshes unmodified; runtime scale, low-saturation tint, tick animation):
+Hemp Grain Sack by Polyfork (https://polyfork.dev/asset/hemp-grain-sack-f91edc), CC BY 4.0
+Grain Sheaf Stack by Polyfork (https://polyfork.dev/asset/grain-sheaf-stack-808486), CC BY 4.0
+Open Woodshed by Polyfork (https://polyfork.dev/asset/open-woodshed-050a0a), CC BY 4.0
+Stone Ring Campfire by Polyfork (https://polyfork.dev/asset/stone-ring-campfire-8a0c6f), CC BY 4.0
+Clay Wine Jar by Polyfork (https://polyfork.dev/asset/clay-wine-jar-8eea26), CC BY 4.0
+Stone Guardian Beast by Polyfork (https://polyfork.dev/asset/stone-guardian-beast-663ee9), CC BY 4.0
+Mulberry Tree by Polyfork (https://polyfork.dev/asset/mulberry-tree-032f4e), CC BY 4.0
+Silkworm Tray Rack by Polyfork (https://polyfork.dev/asset/silkworm-tray-rack-bf6067), CC BY 4.0
+Wooden Teoke Bucket by Polyfork (https://polyfork.dev/asset/wooden-teoke-bucket-e65f35), CC BY 4.0
+Compost Heap by Polyfork (https://polyfork.dev/asset/compost-heap-dfec38), CC BY 4.0
+
+v2.7.3 independent NPC character additions (source meshes unmodified; runtime scale, skeletal locomotion):
+Male Villager by Polyfork (https://polyfork.dev/asset/villager-40255c), CC BY 4.0
+Samurai Warrior by Polyfork (https://polyfork.dev/asset/samurai-warrior-f2ebbe), CC BY 4.0
+Merchant by Polyfork (https://polyfork.dev/asset/merchant-6f606b), CC BY 4.0
+Buddhist Monk by Polyfork (https://polyfork.dev/asset/buddhist-monk-39f498), CC BY 4.0
+
+v2.8.0 curated four-scenery landmarks, estate architecture & painter NPC additions (source meshes unmodified; runtime scale, skeletal locomotion):
+Chinese Hexagonal Pavilion by Polyfork (https://polyfork.dev/asset/chinese-hexagonal-pavilion-09d04e), CC BY 4.0
+Chinese Zigzag Bridge by Polyfork (https://polyfork.dev/asset/chinese-zigzag-bridge-d8519e), CC BY 4.0
+Market Stall by Polyfork (https://polyfork.dev/asset/market-stall-94937d), CC BY 4.0
+Camp Gate by Polyfork (https://polyfork.dev/asset/camp-gate-2de13f), CC BY 4.0
+City Gate by Polyfork (https://polyfork.dev/asset/city-gate-77d012), CC BY 4.0
+Arched Stone Bridge by Polyfork (https://polyfork.dev/asset/arched-stone-bridge-9474cf), CC BY 4.0
+Townswoman by Polyfork (https://polyfork.dev/asset/townswoman-5ca8b5), CC BY 4.0
+
+v2.9.11 articulated cargo trailer upgrade (Polyfork / Lucas Martinic, CC BY 4.0):
+Cargo Trailer by Polyfork (https://polyfork.dev/asset/cargo-trailer-213847), CC BY 4.0
+
+v2.9.28 protagonist upgrade (wuxia-hero.glb; CC BY 4.0; Song-dynasty costume recolor, western weapons removed, woven bamboo hat & cloak added, PBR lighting calibrated for Mangzhong):
+Animated Stylized Character - Rogue Warrior by Karthik Naidu (https://sketchfab.com/3d-models/animated-stylized-character-rogue-warrior-e49c999cc7ce4668a7fdeff328ad0b93), CC BY 4.0
+
+v2.9.29 bamboo backpack & mocap run upgrades (song-bamboo-backpack.glb / wuxia-hero.glb):
+Wicker Basket 02 by Poly Haven (https://polyhaven.com/a/wicker_basket_02), CC0 1.0 Public Domain (lid removed, tapered and optimized for Mangzhong)
+Xbot.glb Mixamo Run motion-capture clip from three.js official examples (https://github.com/mrdoob/three.js), MIT License (retargeted onto protagonist skeleton)
+
+v2.9.31 stage-2 Song-dynasty architecture & pastoral additions (Polyfork / Lucas Martinic, CC BY 4.0):
+Chinese Garden Wall by Polyfork (https://polyfork.dev/asset/chinese-garden-wall-d2f1a1), CC BY 4.0
+Chinese Scholar Tree by Polyfork (https://polyfork.dev/asset/chinese-scholar-tree-059fce), CC BY 4.0
+Stone Lantern by Polyfork (https://polyfork.dev/asset/stone-lantern-d56d0a), CC BY 4.0
+Ox Cart by Polyfork (https://polyfork.dev/asset/ox-cart-c12bca), CC BY 4.0
+
+v2.9.33 Batch-C Song-dynasty asset replacements:
+- Refined farm dog Ahe (song-farm-dog.glb): derived from Farm Dog by Polyfork (https://polyfork.dev/asset/farm-dog-723730, CC BY 4.0), smoothed golden fur coat, Song bell collar & optimized skeletal animations.
+- Original Mangzhong Song-style 3D assets (CC0 1.0): song-moon-gate.glb, song-drying-shed.glb, song-drone-harvester.glb, song-drone-nectar.glb, song-lotus-basin.glb.
+
+v2.9.40 Poly Haven CC0 1.0 asset replacements (optimized in Blender 5.3.1, 512px textures, zero external dependencies):
+- song-oak-tree.glb: original stylized Jiangnan scholar/camphor tree with radial smooth canopy normals and alpha-cutout botanical leaf-spray texture + bark texture from Bark Brown 02 by Poly Haven (https://polyhaven.com/a/bark_brown_02), CC0 1.0 Public Domain.
+- song-workbench.glb: Chinese Console Table by Poly Haven (https://polyhaven.com/a/chinese_console_table), CC0 1.0 Public Domain.
+- song-stool.glb: Chinese Stool by Poly Haven (https://polyhaven.com/a/chinese_stool), CC0 1.0 Public Domain.
+- song-tea-table.glb: Chinese Tea Table by Poly Haven (https://polyhaven.com/a/chinese_tea_table), CC0 1.0 Public Domain.
+- song-ceramic-jar.glb: Antique Ceramic Vase 01 by Poly Haven (https://polyhaven.com/a/antique_ceramic_vase_01), CC0 1.0 Public Domain.
+- song-garden-rock.glb: Boulder 01 by Poly Haven (https://polyhaven.com/a/boulder_01), CC0 1.0 Public Domain (re-tinted cool blue-gray lake rock & decimated).
+
+v3.0.0-P0 Song-dynasty world overhaul:
+- arch-textures.js: Clay Roof Tiles 02, Clay Plaster, Dark Wood by Poly Haven, CC0 1.0 Public Domain.
+- song-ox-carriage.glb, song-grain-cart.glb, song-plum-tree.glb, song-mulberry-tree.glb: original Mangzhong assets using Poly Haven CC0 textures.
+- npc-laochen.glb, npc-shenqingya.glb, npc-linxiyue.glb, npc-luyuke.glb, npc-guqingyun.glb: Song-dynasty NPC adaptations of Animated Stylized Character - Rogue Warrior by Karthik Naidu (CC BY 4.0).

@@ -1,0 +1,164 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f7f2e7"><title>芒种：金穗青秧 · 二十四节气岁时田园</title><link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css"><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script></head>
+<body><main id="game" aria-label="芒种：金穗青秧，生态田园农耕游戏"><canvas id="scene" aria-label="三维田野，移动与农作操作见入场指南"></canvas><div class="scene-vignette"></div><div class="intro-shade"></div>
+<header class="edition"><span class="edition-glyph" data-icon="wheat"></span><strong>二十四节气 · 芒种卷</strong><i></i><small>第九卷 · 岁时农事</small></header>
+<section id="intro" class="intro" aria-labelledby="intro-title">
+  <div class="folio"><i></i> 第九卷 · 中国人的时间制度</div>
+  <h1 id="intro-title">芒种<span>金 穗 青 秧</span></h1>
+  <blockquote class="intro-quote"><p>有芒之种谷可稼种矣</p><cite>——《月令七十二候集解》</cite></blockquote>
+  <p class="intro-thesis">收一穗将尽之金，插一株初生之青——终与始，在芒种这一刻交接</p>
+  <p class="route" aria-label="观候知时，龙口夺麦，时雨插青，晒谷安居"><span>观候知时</span><i aria-hidden="true">→</i><span>龙口夺麦</span><i aria-hidden="true">→</i><span>时雨插青</span><i aria-hidden="true">→</i><span>晒谷安居</span></p>
+  <div class="entry-actions"><button disabled id="start-btn" class="primary-button"><span id="start-label">踏入芒种</span><span aria-hidden="true">↗</span></button><button disabled id="intro-tour" class="quiet-button" title="三分钟看完芒种三候：观候知时、龙口夺麦、时雨插青、晒谷安居（不改动你的进度）">入卷 · 三分钟</button><button id="intro-help" class="quiet-button">操作指南</button></div>
+  <div class="load-status" role="status" id="load-status">加载田野与大院中…</div>
+</section>
+
+<section id="seasonal-preface" class="seasonal-preface" aria-label="芒种农时笺" hidden>
+  <div class="preface-scroll"><p class="preface-verse"><span>小满赶天</span><span>芒种赶刻</span></p><small>收尽前岁金 · 插下今夏青</small></div>
+</section>
+<aside id="farm-alert" class="farm-alert game-only" role="status" aria-live="polite" aria-atomic="true" hidden>
+  <span class="farm-alert-seal" aria-hidden="true">农时<br>急令</span>
+  <div><strong id="farm-alert-title"></strong><p id="farm-alert-note"></p></div>
+</aside>
+
+<button type="button" class="solar-dial game-only" id="solar-dial" title="点击翻阅《岁时风物帖》">
+  <span class="dial-ring" id="solar-dial-wheel" aria-hidden="true"><svg class="dial-svg" viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" class="dial-outer"/><circle cx="18" cy="18" r="11.5" class="dial-inner"/><path d="M18 2v2.4M22.1 2.5l-.6 2.3M26 4.1l-1.2 2.1M29.3 6.7l-1.7 1.7M31.9 10l-2.1 1.2M33.5 13.9l-2.3.6M34 18h-2.4M33.5 22.1l-2.3-.6M31.9 26l-2.1-1.2M29.3 29.3l-1.7-1.7M26 31.9l-1.2-2.1M22.1 33.5l-.6-2.3M18 34v-2.4M13.9 33.5l.6-2.3M10 31.9l1.2-2.1M6.7 29.3l1.7-1.7M4.1 26l2.1-1.2M2.5 22.1l2.3-.6M2 18h2.4M2.5 13.9l2.3.6M4.1 10l2.1 1.2M6.7 6.7l1.7 1.7M10 4.1l1.2 2.1M13.9 2.5l.6 2.3" class="dial-ticks"/><path d="M26 4.1A16 16 0 0 1 31.9 10" class="dial-mangzhong"/><line x1="18" y1="18" x2="18" y2="6.5" class="dial-needle"/></svg></span>
+  <span class="dial-text">
+    <strong id="solar-dial-stage">小满尾 · 麦气初黄</strong>
+    <small><span id="solar-dial-time">第1日 · 巳时晴耕</span> · <span id="weather-icon" data-icon="sun"></span></small>
+  </span>
+</button>
+<button type="button" class="timing-window game-only" id="timing-window" hidden aria-live="polite" title="点击按当下农时引路">
+  <span class="tw-seal" id="tw-seal" aria-hidden="true">赶刻</span>
+  <div class="tw-body">
+    <div class="tw-head"><strong id="tw-title"></strong><b id="tw-timer"></b></div>
+    <small id="tw-note"></small>
+    <span class="tw-bar" aria-hidden="true"><i id="tw-fill"></i></span>
+  </div>
+</button>
+
+<nav class="rail" aria-label="田野侧栏">
+  <button class="game-only" id="workshop-btn" aria-label="司农田簿与大院工坊" data-tip="田簿 · U / J"><span data-icon="barn"></span></button>
+  <button class="game-only" id="craft-btn" aria-label="风物手账与知交行囊" data-tip="风物手账 · K"><span data-icon="craft-tea"></span><i id="craft-badge" hidden></i></button>
+  <button class="game-only" id="album-btn" aria-label="岁时风物帖" data-tip="风物帖 · B"><span data-icon="book"></span><i id="album-new" hidden></i></button>
+  <button class="game-only" id="photo-btn" aria-label="观景拍照" data-tip="观景 · P"><span data-icon="camera"></span></button>
+  <button id="settings-btn" aria-label="系统设置" data-tip="设置 · Esc"><span data-icon="settings"></span></button>
+</nav>
+
+<div class="hud-top-right game-only">
+  <button type="button" class="craft-pill" id="hud-craft-pill" hidden title="点击查看风物手作进度" aria-label="风物手作进度"></button>
+  <button type="button" class="resource-chip" id="resource-chip" title="点击打开司农工坊" aria-label="物资与司农工坊">
+    <span class="res-seal"><b id="hud-rank">初耕农人</b></span>
+    <span class="res-sep"></span>
+    <span class="res-item" title="仓粮"><span data-icon="wheat"></span><b id="hud-grain">0</b></span>
+    <span class="res-item coin" title="丰年通宝"><span data-icon="coin"></span><b id="hud-coins">0</b></span>
+    <span class="res-item pack" id="hud-pack-wrap" title="竹编背篓"><span data-icon="basket"></span><b id="hud-pack">0/36</b><span class="pack-bar" aria-hidden="true"><i id="hud-pack-fill"></i></span></span>
+    <span class="res-item plum" id="hud-plum" hidden><span data-icon="craft-plum"></span><b id="hud-plum-time"></b></span>
+  </button>
+</div>
+
+<div class="bearing" id="nav-hint" hidden></div>
+
+<aside class="orders game-only focused" id="orders" hidden aria-label="农事窄签">
+  <div class="orders-bar"><small>时令农事</small><button type="button" id="orders-toggle" aria-expanded="false" aria-label="展开全部农事" title="展开全部农事">展开</button></div>
+  <button type="button" class="almanac-strip" id="almanac-strip" title="点击按今日农时宜忌引路">
+    <span class="alm-row"><i class="alm-tag is-yi">宜</i><b id="alm-yi-text">开镰刈麦</b></span>
+    <span class="alm-row"><i class="alm-tag is-ji">忌</i><span id="alm-ji-text">熟穗久荒</span></span>
+  </button>
+  <div class="pentad-card" id="pentad-card" role="button" aria-label="追踪候应主线" tabindex="0">
+    <header><small id="pentad-kicker">一候 · 螳螂生</small><b id="pentad-progress-text"></b></header>
+    <div class="pentad-title" id="pentad-title"></div>
+    <div class="meter"><i id="pentad-bar"></i></div>
+  </div>
+  <div class="contract-card" id="contract-card" role="button" aria-label="追踪当前货单" tabindex="0">
+    <header><small>司农货单</small><b id="contract-seq">#1</b></header>
+    <div class="contract-line"><strong id="contract-title"></strong><span id="contract-count">0/0</span></div>
+    <em id="contract-reward"></em>
+    <div class="meter"><i id="contract-bar"></i></div>
+  </div>
+  <header class="orders-sub"><small id="orders-title">今日委托</small><b id="orders-day"></b></header>
+  <ol id="orders-list"></ol>
+</aside>
+
+<aside class="minimap-hud game-only" id="minimap-hud" aria-label="水彩微缩舆图">
+  <canvas id="circular-minimap" width="156" height="156"></canvas>
+  <div class="minimap-footer">
+    <span id="minimap-zone">南风金麦海</span>
+    <button type="button" id="minimap-zoom" title="切换小地图视野">近距</button>
+  </div>
+</aside>
+
+<div id="toast" role="status" aria-live="polite"></div><div id="floating-labels" aria-hidden="true"></div>
+<div id="crosshair" hidden><i></i><span id="crosshair-label"></span></div><div id="hover-label" hidden></div>
+<div class="action-feedback" id="action-feedback" hidden><span id="action-phase"></span><div><i id="action-fill"></i></div><small id="action-percent"></small></div>
+<button class="station-prompt" id="station-prompt" hidden aria-live="polite" aria-atomic="true"><span data-icon="barn"></span><div><b id="station-title"></b><small id="station-desc"></small></div><kbd>R</kbd><i id="station-progress"></i></button>
+<button id="vehicle-action" class="vehicle-action" hidden><span data-icon="tractor"></span><b></b><kbd>G</kbd></button>
+<div id="save-status" role="alert" hidden></div>
+<section id="garden-viewbar" class="garden-viewbar game-only" aria-label="院景赏看" hidden><strong id="garden-view-title"></strong><div><button type="button" id="garden-view-near">走近赏看</button><button type="button" id="garden-view-workshop">继续营造</button></div></section>
+
+<nav class="toolbar game-only" aria-label="农具">
+  <button type="button" class="tool" data-tool="harvest" aria-label="收割 · 1" title="收割熟麦稻 · 1"><kbd>1</kbd><em class="tool-lv" data-tool-lv="harvest" hidden></em><span data-icon="sickle"></span><b>收割</b></button>
+  <button type="button" class="tool" data-tool="seed" aria-label="播栽 · 2" title="带肥播麦 / 插秧 · 2"><kbd>2</kbd><em class="tool-lv" data-tool-lv="seed" hidden></em><span data-icon="seed"></span><b>播栽</b></button>
+  <button type="button" class="tool" data-tool="water" aria-label="甘露 · 3" title="甘露水肥润苗 · 3"><kbd>3</kbd><em class="tool-lv" data-tool-lv="water" hidden></em><span data-icon="water"></span><b>甘露</b><span class="water-meter" aria-hidden="true"><i id="hud-water-fill"></i></span></button>
+  <button type="button" class="tool special" id="whistle-btn" aria-label="唤犬 · Q" title="吹哨唤阿禾随行拾麦 · Q"><kbd>Q</kbd><span data-icon="dog"></span><b>唤阿禾</b></button>
+  <button type="button" class="tool special" id="gather-btn" aria-label="一键收穗 · F" title="万穗归仓 · 一键收拢全田已割麦穗 · F"><kbd>F</kbd><span data-icon="basket"></span><b>一键收穗</b></button>
+  <button type="button" class="tool special" id="dial-btn" aria-label="拨晷知时 · T" title="拨晷知时 · 观候 / 候时 · T"><kbd>T</kbd><span data-icon="sun"></span><b>拨晷</b></button>
+</nav>
+
+<div class="vehicle-hud" id="vehicle-hud" hidden><span data-icon="tractor"></span><b id="speed-label">0</b> km/h</div>
+<div class="mobile-controls game-only"><div class="mobile-pad"><button type="button" data-move="w" aria-label="向前">⌃</button><button type="button" data-move="a" aria-label="向左">‹</button><button type="button" data-move="s" aria-label="向后">⌄</button><button type="button" data-move="d" aria-label="向右">›</button></div><button type="button" id="mobile-action" aria-label="按住持续劳作">劳作</button></div>
+<section class="photo-panel" id="photo-panel" hidden aria-label="观景模式"><div class="photo-cams" role="group" aria-label="大师机位"><button data-cam="courtyard" title="F1 · 云禾大院">大院</button><button data-cam="wheat" title="F2 · 南风麦海">麦海</button><button data-cam="brook" title="F3 · 溪畔青秧">溪田</button><button data-cam="tea" title="F4 · 晒场茶寮">茶寮</button></div><div class="photo-light"><button data-light="current">此刻</button><button data-light="morning">朝晴</button><button data-light="noon">正午</button><button data-light="afternoon">午后</button><button data-light="sunset">晚照</button><button data-light="night">星夜</button></div><button id="photo-orbit" class="photo-orbit-btn" aria-pressed="false" title="O · 缓行环绕运镜">缓行运镜</button><button id="photo-timelapse" class="photo-timelapse-btn" aria-pressed="false" title="T · 24 秒昼夜晴雨延时循环演示">昼夜延时</button><button id="photo-reel" class="photo-reel-btn" title="按 5 镜分镜自动运镜并录制 30 秒纯净实录">导拍 30s</button><button id="photo-save">保存 PNG</button><button id="photo-exit">返回</button></section>
+<aside id="director-hud" class="director-hud" hidden aria-live="polite"><span class="director-dot" aria-hidden="true"></span><span id="director-status">正在导拍 30 秒实录</span><b id="director-timer">30s</b><button type="button" id="director-stop">结束并保存</button></aside>
+<aside id="timelapse-hud" class="timelapse-hud" hidden aria-live="polite"><span class="tl-seal" aria-hidden="true">岁时</span><div class="tl-info"><strong id="tl-shichen">卯时 · 晓露晨光</strong><small id="tl-desc">昼夜晴雨延时 · F1–F4 切机位 · O 环绕 · H 隐标</small></div><button type="button" id="tl-pause">暂停</button><button type="button" id="tl-hide" title="H · 隐去浮标以便纯净录屏">隐标</button><button type="button" id="tl-stop">退出</button></aside>
+<aside id="tour-hud" class="tour-hud" hidden aria-live="polite">
+  <div class="tour-caption" id="tour-caption"><span class="tour-seal" id="tour-seal">卷首</span><strong id="tour-title">芒种</strong><p id="tour-line">有芒之种谷可稼种矣</p></div>
+  <div class="tour-meter" aria-hidden="true"><i id="tour-fill"></i></div>
+  <span class="tour-clock" id="tour-clock">0:00 / 3:00</span>
+  <button type="button" id="tour-exit" title="Esc · 出卷">出卷</button>
+</aside>
+<section id="tour-finale" class="tour-finale" hidden role="dialog" aria-label="芒种终章卷轴">
+  <div class="tour-scroll">
+    <span class="tour-scroll-seal">终章</span>
+    <h2>芒种 · 岁时礼成</h2>
+    <ol>
+      <li><b>一候</b>螳螂生<small>开镰入仓，溪田插青</small></li>
+      <li><b>二候</b>鵙始鸣<small>梅熟时雨，插秧趁水浑</small></li>
+      <li><b>三候</b>反舌无声<small>林禽静歇，新秧正拔节</small></li>
+    </ol>
+    <p class="tour-scroll-stats" id="tour-stats"></p>
+    <p class="tour-scroll-motto">观候知时 · 顺岁稼穑</p>
+    <div class="tour-scroll-actions"><button type="button" id="tour-replay" class="quiet-button">再入卷</button><button type="button" id="tour-leave" class="primary-button"><span>出卷 · 回到我的田野</span><span aria-hidden="true">↗</span></button></div>
+  </div>
+</section>
+<section id="season-finale" class="tour-finale" hidden role="dialog" aria-label="芒种终章卷轴">
+  <div class="tour-scroll">
+    <span class="tour-scroll-seal">终章</span>
+    <h2>芒种 · 岁时礼成</h2>
+    <ol id="finale-pentads"></ol>
+    <p class="tour-scroll-stats" id="finale-stats"></p>
+    <p class="tour-scroll-stats" id="finale-loss"></p>
+    <p class="tour-scroll-motto">观候知时 · 顺岁稼穑</p>
+    <div class="tour-scroll-actions"><button type="button" id="finale-close" class="primary-button"><span>继续耕作</span><span aria-hidden="true">↗</span></button></div>
+  </div>
+</section>
+<section id="station-dock" class="station-dock game-only" hidden role="dialog" aria-label="场域交互"></section>
+<section id="npc-dialog" class="npc-dialog game-only" hidden role="dialog" aria-label="人物叙话">
+  <div class="npc-dialog-inner">
+    <div class="npc-dialog-main">
+      <div class="npc-dialog-head">
+        <span class="npc-dialog-seal" id="npc-dialog-seal" aria-hidden="true">农</span>
+        <div class="npc-dialog-id">
+          <div class="npc-dialog-name-row"><strong id="npc-dialog-name"></strong><small id="npc-dialog-role"></small></div>
+          <div class="npc-dialog-bond" id="npc-dialog-bond"></div>
+        </div>
+      </div>
+      <p class="npc-dialog-text" id="npc-dialog-text"></p>
+      <div class="npc-dialog-gifts" id="npc-dialog-gifts" hidden></div>
+    </div>
+    <div class="npc-dialog-choices" id="npc-dialog-choices"></div>
+  </div>
+</section>
+</main>
+
+<div class="modal-backdrop" id="modal-backdrop" hidden><section class="modal" id="modal" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" aria-label="关闭"><span data-icon="close"></span></button><div id="modal-body"></div>
+<section id="ledger" hidden></section>
+</section></div>
+<input id="save-file" type="file" accept=".json,application/json" hidden><div id="fatal" hidden role="alert"><h2>需要 WebGL 2</h2><p>请使用开启硬件加速的现代浏览器。</p><button onclick="location.reload()">重试</button></div><script type="module" src="./main.js"></script></body></html>

@@ -1,0 +1,360 @@
+[
+  {
+    "id": "wheelbarrow-0f8406",
+    "title": "Wheelbarrow",
+    "local": "wheelbarrow-0f8406.glb",
+    "bytes": 65096,
+    "sha256": "7e9178ffeb169c7726198125523dfa1dbe5ac001820802d824ad88bc06e0a6eb",
+    "source": "https://polyfork.dev/cdn/wheelbarrow-0f8406.glb",
+    "page": "https://polyfork.dev/asset/wheelbarrow-0f8406",
+    "size_m": {
+      "x": 0.54,
+      "y": 0.75,
+      "z": 1.3
+    },
+    "origin_y": 0,
+    "triangles": 556,
+    "nodes": [
+      "wheelbarrow",
+      "barrow-body",
+      "wheel",
+      "wheel-mesh"
+    ],
+    "node_transforms": [
+      {
+        "name": "wheelbarrow"
+      },
+      {
+        "name": "barrow-body"
+      },
+      {
+        "name": "wheel",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0.14488887394336025,
+          0.62,
+          1
+        ]
+      },
+      {
+        "name": "wheel-mesh"
+      }
+    ],
+    "animations": [],
+    "mesh_count": 2,
+    "materials": 1,
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files)",
+    "license_url": "https://polyfork.dev/licensing",
+    "modifications": "Original GLB unchanged. Runtime may scale, recolor, rotate and animate authored pivots.",
+    "rigged_parts": {
+      "wheel": {
+        "axis": "x",
+        "range_degrees": [
+          0,
+          150
+        ]
+      }
+    },
+    "rig_source": "https://polyfork.dev/api/assets/wheelbarrow-0f8406"
+  },
+  {
+    "id": "watering-can-b22758",
+    "title": "Watering Can",
+    "local": "watering-can-b22758.glb",
+    "bytes": 59020,
+    "sha256": "05a36353742c5528bc37fe1dfd88b8cf726f4965289e7ba274722adce44096e0",
+    "source": "https://polyfork.dev/cdn/watering-can-b22758.glb",
+    "page": "https://polyfork.dev/asset/watering-can-b22758",
+    "size_m": {
+      "x": 0.18,
+      "y": 0.35,
+      "z": 0.46
+    },
+    "origin_y": 0,
+    "triangles": 492,
+    "nodes": [
+      "watering-can",
+      "can",
+      "handle",
+      "handle-strap",
+      "rose",
+      "rose-head"
+    ],
+    "node_transforms": [
+      {
+        "name": "watering-can"
+      },
+      {
+        "name": "can"
+      },
+      {
+        "name": "handle",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0.256,
+          -0.0765,
+          1
+        ]
+      },
+      {
+        "name": "handle-strap"
+      },
+      {
+        "name": "rose",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0.7431448254773942,
+          -0.6691306063588582,
+          0,
+          0,
+          0.6691306063588582,
+          0.7431448254773942,
+          0,
+          0,
+          0.2219222149197671,
+          0.1841116132890972,
+          1
+        ]
+      },
+      {
+        "name": "rose-head"
+      }
+    ],
+    "animations": [],
+    "mesh_count": 3,
+    "materials": 1,
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files)",
+    "license_url": "https://polyfork.dev/licensing",
+    "modifications": "Original GLB unchanged. Runtime may scale, recolor, rotate and animate authored pivots.",
+    "rigged_parts": {
+      "handle": {
+        "axis": "x",
+        "range_degrees": [
+          0,
+          62
+        ]
+      }
+    },
+    "rig_source": "https://polyfork.dev/api/assets/watering-can-b22758"
+  },
+  {
+    "id": "hand-water-pump-448037",
+    "title": "Hand Water Pump",
+    "local": "hand-water-pump-448037.glb",
+    "bytes": 74072,
+    "sha256": "061fa73754608cdcfd5181f9d9e4a9ad95d402b44ef6159de8a37a9c4b85e7f4",
+    "source": "https://polyfork.dev/cdn/hand-water-pump-448037.glb",
+    "page": "https://polyfork.dev/asset/hand-water-pump-448037",
+    "size_m": {
+      "x": 0.94,
+      "y": 1.21,
+      "z": 0.9
+    },
+    "origin_y": 0,
+    "triangles": 626,
+    "nodes": [
+      "hand-water-pump",
+      "",
+      "basin",
+      "",
+      "handle",
+      ""
+    ],
+    "node_transforms": [
+      {
+        "name": "hand-water-pump"
+      },
+      {},
+      {
+        "name": "basin",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0.235,
+          0.035,
+          0,
+          1
+        ]
+      },
+      {},
+      {
+        "name": "handle",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -0.15,
+          1.035,
+          0,
+          1
+        ]
+      },
+      {}
+    ],
+    "animations": [],
+    "mesh_count": 3,
+    "materials": 1,
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files)",
+    "license_url": "https://polyfork.dev/licensing",
+    "modifications": "Original GLB unchanged. Runtime may scale, recolor, rotate and animate authored pivots.",
+    "rigged_parts": {
+      "handle": {
+        "axis": "z",
+        "range_degrees": [
+          0,
+          14
+        ]
+      }
+    },
+    "rig_source": "https://polyfork.dev/api/assets/hand-water-pump-448037"
+  },
+  {
+    "id": "grain-sack-401d96",
+    "title": "Grain Sack",
+    "local": "grain-sack-401d96.glb",
+    "bytes": 52800,
+    "sha256": "8ce27b979ac959361c659085b4befc57c44e4bc42881570c5eaf16b48d7cc58b",
+    "source": "https://polyfork.dev/cdn/grain-sack-401d96.glb",
+    "page": "https://polyfork.dev/asset/grain-sack-401d96",
+    "size_m": {
+      "x": 0.58,
+      "y": 0.73,
+      "z": 0.55
+    },
+    "origin_y": 0,
+    "triangles": 448,
+    "nodes": [
+      "grain-sack",
+      "grain-sack-mesh"
+    ],
+    "node_transforms": [
+      {
+        "name": "grain-sack"
+      },
+      {
+        "name": "grain-sack-mesh"
+      }
+    ],
+    "animations": [],
+    "mesh_count": 1,
+    "materials": 1,
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files)",
+    "license_url": "https://polyfork.dev/licensing",
+    "modifications": "Original GLB unchanged. Runtime may scale, recolor, rotate and animate authored pivots."
+  },
+  {
+    "id": "stream-water-wheel-ea2d68",
+    "title": "Stream Water Wheel",
+    "local": "stream-water-wheel-ea2d68.glb",
+    "bytes": 86816,
+    "sha256": "cd32861a961f40f64f51895ba035ac079bbe0b87aab60bb12f1d51d20387db14",
+    "source": "https://polyfork.dev/cdn/stream-water-wheel-ea2d68.glb",
+    "page": "https://polyfork.dev/asset/stream-water-wheel-ea2d68",
+    "size_m": {
+      "x": 4,
+      "y": 3.47,
+      "z": 2.5
+    },
+    "origin_y": 0,
+    "triangles": 712,
+    "nodes": [
+      "stream-water-wheel",
+      "mill-frame",
+      "wheel",
+      "wheel-mesh"
+    ],
+    "node_transforms": [
+      {
+        "name": "stream-water-wheel",
+        "extras": {
+          "tickLoop": 9
+        }
+      },
+      {
+        "name": "mill-frame"
+      },
+      {
+        "name": "wheel",
+        "translation": [
+          -0.5,
+          2.04658477444273,
+          0
+        ]
+      },
+      {
+        "name": "wheel-mesh"
+      }
+    ],
+    "animations": [
+      {
+        "name": "tick",
+        "channels": 1
+      }
+    ],
+    "mesh_count": 2,
+    "materials": 1,
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files)",
+    "license_url": "https://polyfork.dev/licensing",
+    "modifications": "Original GLB unchanged. Runtime may scale, recolor, rotate and animate authored pivots.",
+    "rigged_parts": {
+      "wheel": {
+        "axis": "z",
+        "continuous": true,
+        "period_seconds": 9
+      }
+    },
+    "rig_source": "https://polyfork.dev/api/assets/stream-water-wheel-ea2d68"
+  }
+]

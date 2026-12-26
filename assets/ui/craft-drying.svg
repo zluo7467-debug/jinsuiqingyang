@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="180" viewBox="0 0 640 180" fill="none">
+  <defs>
+    <linearGradient id="crSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f7f1e2"/><stop offset="100%" stop-color="#ede3cb"/></linearGradient>
+    <linearGradient id="crGround" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f1e8d3"/><stop offset="100%" stop-color="#e2d5b7"/></linearGradient>
+  </defs>
+  <rect width="640" height="180" fill="url(#crSky)"/>
+  <!-- 远山与粉墙黛瓦 -->
+  <path d="M-2 98 Q106 56 210 88 Q320 108 428 73 Q534 62 644 88 V182 H-2 Z" fill="#ded5bd" opacity="0.78"/>
+  <path d="M-2 92 H330 V128 H-2 Z" fill="#e2dac6" stroke="#6b5c49" stroke-width="1.1" opacity="0.9"/>
+  <path d="M-2 87 Q164 85 332 88 L332 93 H-2 Z" fill="#5e5b54"/>
+  <!-- 院地 -->
+  <path d="M-2 128 Q320 125 642 128 V182 H-2 Z" fill="url(#crGround)"/>
+  <path d="M-2 128 Q320 125 642 128" stroke="#857154" stroke-width="1.2" opacity="0.45"/>
+  <!-- 竹匾晒金谷 -->
+  <g transform="translate(22,126)" stroke="#55412b" stroke-width="1.2">
+    <ellipse cx="44" cy="24" rx="40" ry="13" fill="#b78649"/>
+    <ellipse cx="44" cy="21" rx="36" ry="10" fill="#e4b046"/>
+    <circle cx="32" cy="20" r="1.5" fill="#9c6a1a" stroke="none"/><circle cx="46" cy="23" r="1.5" fill="#9c6a1a" stroke="none"/><circle cx="58" cy="19" r="1.5" fill="#9c6a1a" stroke="none"/>
+  </g>
+  <g transform="translate(114,142)" stroke="#55412b" stroke-width="1.2">
+    <ellipse cx="46" cy="20" rx="44" ry="14" fill="#b78649"/>
+    <ellipse cx="46" cy="17" rx="39" ry="11" fill="#eab952"/>
+    <circle cx="34" cy="16" r="1.5" fill="#9c6a1a" stroke="none"/><circle cx="52" cy="19" r="1.5" fill="#9c6a1a" stroke="none"/><circle cx="64" cy="15" r="1.5" fill="#9c6a1a" stroke="none"/>
+  </g>
+  <g transform="translate(174,114)" stroke="#55412b" stroke-width="1.15">
+    <ellipse cx="36" cy="16" rx="34" ry="10" fill="#b78649"/>
+    <ellipse cx="36" cy="14" rx="30" ry="8" fill="#e0ac42"/>
+  </g>
+  <g transform="translate(248,130)" stroke="#55412b" stroke-width="1.15">
+    <ellipse cx="34" cy="15" rx="32" ry="9" fill="#b78649"/>
+    <ellipse cx="34" cy="13" rx="28" ry="7" fill="#e6b44d"/>
+  </g>
+  <!-- 梅竹茶寮 -->
+  <g transform="translate(310,16)" stroke="#443526" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M26 128 H296 V148 H26 Z" fill="#e4d4b4"/>
+    <path d="M46 42 H58 V148 H46 Z M234 42 H246 V148 H234 Z M136 42 H146 V128 H136 Z" fill="#9a6437"/>
+    <path d="M46 48 H246 V58 H46 Z" fill="#825128"/>
+    <path d="M4 47 Q76 26 146 6 Q222 10 298 6 Q306 28 316 47 Q160 50 4 47 Z" fill="#4f524c"/>
+    <path d="M10 46 H310" stroke="#b64635" stroke-width="4.5"/>
+    <!-- 茶案与青瓷壶 -->
+    <path d="M108 102 H212 V110 H108 Z M116 110 H123 V134 H116 Z M197 110 H204 V134 H197 Z" fill="#a86d3d"/>
+    <ellipse cx="160" cy="96" rx="12" ry="9" fill="#437b67"/>
+    <path d="M155 85 H165 V89 H155 Z" fill="#315c4d"/>
+    <path d="M172 94 Q179 94 176 100" stroke="#315c4d" stroke-width="2.4" fill="none"/>
+    <path d="M148 96 L141 92" stroke="#315c4d" stroke-width="2.4"/>
+    <path d="M184 86 Q191 84 198 86 L197 102 H185 Z" fill="#639378"/>
+    <ellipse cx="132" cy="100" rx="10" ry="3.5" fill="#f9f4e7"/>
+    <circle cx="129" cy="98" r="3" fill="#c78d2e" stroke-width="0.9"/>
+    <circle cx="135" cy="98" r="3" fill="#b84a38" stroke-width="0.9"/>
+  </g>
+  <!-- 淡彩茶烟 -->
+  <path d="M466 94 Q462 84 468 75 Q474 66 468 58" stroke="#7d8e84" stroke-width="1.3" stroke-linecap="round" opacity="0.55" fill="none"/>
+  <!-- 绿树与竹影 -->
+  <g stroke="#34503f" stroke-width="1.15" opacity="0.92">
+    <ellipse cx="86" cy="74" rx="18" ry="22" fill="#5d8d72"/>
+    <ellipse cx="106" cy="82" rx="14" ry="16" fill="#46735f"/>
+    <ellipse cx="606" cy="116" rx="28" ry="22" fill="#46735f"/>
+  </g>
+</svg>

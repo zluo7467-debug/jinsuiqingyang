@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="180" viewBox="0 0 640 180" fill="none">
+  <defs>
+    <linearGradient id="rtSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f2e4cf"/><stop offset="65%" stop-color="#f7ecda"/><stop offset="100%" stop-color="#ebd9bd"/></linearGradient>
+    <linearGradient id="rtWheat" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e8bc62"/><stop offset="100%" stop-color="#cc9335"/></linearGradient>
+  </defs>
+  <rect width="640" height="180" fill="url(#rtSky)"/>
+  <!-- 淡彩新月与暮云 -->
+  <ellipse cx="412" cy="36" rx="34" ry="24" fill="#fff7e2" opacity="0.45"/>
+  <path d="M408 26 A14 14 0 1 0 420 46 A11 11 0 1 1 408 26 Z" fill="#fffdf3" stroke="#9e8762" stroke-width="0.9"/>
+  <path d="M460 44 H552 Q568 44 568 34 Q568 24 552 24 H518 Q508 16 494 24 H472 Q460 24 460 34 Z" fill="#63748c" opacity="0.82"/>
+  <path d="M518 52 H606 Q618 52 618 44 Q618 37 606 37 H530 Z" fill="#bc5b45" opacity="0.72"/>
+  <path d="M388 76 H448 Q456 76 456 70 Q456 64 446 64 H396 Z" fill="#c77057" opacity="0.65"/>
+  <!-- 远山层峦 -->
+  <path d="M-2 118 Q130 66 260 98 Q390 120 516 74 Q580 68 644 90 V182 H-2 Z" fill="#b7cdc3" opacity="0.75"/>
+  <path d="M-2 132 Q150 95 310 116 Q470 132 644 94 V182 H-2 Z" fill="#546880" opacity="0.86"/>
+  <!-- 金色麦浪与小径 -->
+  <path d="M210 182 C296 126 446 106 642 112 V182 Z" fill="url(#rtWheat)"/>
+  <path d="M210 182 C296 126 446 106 642 112" stroke="#7a5420" stroke-width="1.2" opacity="0.52"/>
+  <path d="M262 182 C354 140 492 126 642 134 V182 Z" fill="#cf983a"/>
+  <path d="M268 182 C292 152 332 140 318 124 C308 116 286 118 268 126 L232 182 Z" fill="#ccb998"/>
+  <!-- 麦束 -->
+  <g transform="translate(508,118)" stroke="#4d3921" stroke-width="1.15">
+    <path d="M4 26 L9 8 H17 L22 26 Z" fill="#ba7f24"/>
+    <path d="M7 16 H19 V19 H7 Z" fill="#7c4e15"/>
+  </g>
+  <g transform="translate(556,112)" stroke="#4d3921" stroke-width="1.15">
+    <path d="M4 28 L9 8 H17 L22 28 Z" fill="#c48828"/>
+    <path d="M7 17 H19 V20 H7 Z" fill="#7c4e15"/>
+  </g>
+  <!-- 望稼亭与宫灯 -->
+  <g transform="translate(48,26)" stroke="#3b3024" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="24" cy="54" r="34" fill="#4c7a65"/>
+    <circle cx="52" cy="40" r="28" fill="#5e8e75"/>
+    <circle cx="14" cy="94" r="26" fill="#3a6351"/>
+    <path d="M46 116 H170 V132 H46 Z" fill="#a87644"/>
+    <path d="M54 68 H62 V116 H54 Z M154 68 H162 V116 H154 Z M86 68 H93 V116 H86 Z M124 68 H131 V116 H124 Z" fill="#9a5036"/>
+    <path d="M26 71 Q108 58 190 71 L166 48 H50 Z" fill="#3b6e5c"/>
+    <path d="M32 70 H184" stroke="#b64635" stroke-width="2.8"/>
+    <path d="M76 34 H140 V50 H76 Z" fill="#d99d44"/>
+    <path d="M50 37 Q108 16 166 37 L108 4 Z" fill="#467d69"/>
+    <path d="M56 36 H160" stroke="#b64635" stroke-width="2.4"/>
+    <!-- 暖黄宫灯柔光 -->
+    <circle cx="43.5" cy="82" r="10" fill="#f7cf6c" opacity="0.28" stroke="none"/>
+    <circle cx="172.5" cy="82" r="10" fill="#f7cf6c" opacity="0.28" stroke="none"/>
+    <rect x="38" y="74" width="11" height="16" rx="4" fill="#f2b84b"/>
+    <rect x="167" y="74" width="11" height="16" rx="4" fill="#f2b84b"/>
+    <rect x="64" y="76" width="9" height="13" rx="3" fill="#f5c96b"/>
+    <rect x="143" y="76" width="9" height="13" rx="3" fill="#f5c96b"/>
+  </g>
+  <!-- 前景墨绿草丛 -->
+  <path d="M-2 182 Q46 138 118 158 Q174 146 232 182 Z" fill="#3b6e5c" stroke="#28483b" stroke-width="1.2"/>
+</svg>

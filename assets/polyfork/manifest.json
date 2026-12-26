@@ -1,0 +1,824 @@
+[
+  {
+    "id": "compact-tractor-35b84b",
+    "title": "Compact Tractor",
+    "local": "compact-tractor-35b84b.glb",
+    "bytes": 344356,
+    "source": "https://polyfork.dev/cdn/compact-tractor-35b84b.glb",
+    "page": "https://polyfork.dev/asset/compact-tractor-35b84b",
+    "size_m": {
+      "x": 1.71,
+      "y": 2,
+      "z": 2.83
+    },
+    "origin_y": 0,
+    "nodes": [
+      "compact-tractor",
+      "body",
+      "steer-fl",
+      "wheel-fl",
+      "wheel-fl-mesh",
+      "wheel-rl",
+      "wheel-rl-mesh",
+      "steer-fr",
+      "wheel-fr",
+      "wheel-fr-mesh",
+      "wheel-rr",
+      "wheel-rr-mesh"
+    ],
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files); Polyfork end-product license",
+    "license_url": "https://polyfork.dev/licensing",
+    "animations": []
+  },
+  {
+    "id": "plum-tree-565179",
+    "title": "Plum Tree",
+    "local": "plum-tree-565179.glb",
+    "bytes": 81616,
+    "source": "https://polyfork.dev/cdn/plum-tree-565179.glb",
+    "page": "https://polyfork.dev/asset/plum-tree-565179",
+    "size_m": {
+      "x": 1.45,
+      "y": 3.01,
+      "z": 1.26
+    },
+    "origin_y": 0,
+    "nodes": [
+      "plum-tree",
+      "plum-tree-mesh",
+      "fruit",
+      "fruit-0",
+      "fruit-1",
+      "fruit-2",
+      "fruit-3",
+      "fruit-4",
+      "fruit-5",
+      "fruit-6",
+      "fruit-7",
+      "fruit-8",
+      "fruit-9"
+    ],
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files); Polyfork end-product license",
+    "license_url": "https://polyfork.dev/licensing",
+    "animations": []
+  },
+  {
+    "id": "bamboo-grove-clump-7c747d",
+    "title": "Bamboo Grove Clump",
+    "local": "bamboo-grove-clump-7c747d.glb",
+    "bytes": 170116,
+    "source": "https://polyfork.dev/cdn/bamboo-grove-clump-7c747d.glb",
+    "page": "https://polyfork.dev/asset/bamboo-grove-clump-7c747d",
+    "size_m": {
+      "x": 6.41,
+      "y": 5.97,
+      "z": 5.54
+    },
+    "origin_y": 0,
+    "nodes": [
+      "bamboo-grove-clump",
+      "clump-static",
+      "culm-top-01",
+      "culm-top-01-mesh",
+      "culm-top-02",
+      "culm-top-02-mesh",
+      "culm-top-03",
+      "culm-top-03-mesh",
+      "culm-top-04",
+      "culm-top-04-mesh",
+      "culm-top-05",
+      "culm-top-05-mesh",
+      "culm-top-06",
+      "culm-top-06-mesh",
+      "culm-top-07",
+      "culm-top-07-mesh",
+      "culm-top-08",
+      "culm-top-08-mesh",
+      "culm-top-09",
+      "culm-top-09-mesh",
+      "culm-top-10",
+      "culm-top-10-mesh",
+      "culm-top-11",
+      "culm-top-11-mesh",
+      "culm-top-12",
+      "culm-top-12-mesh"
+    ],
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files); Polyfork end-product license",
+    "license_url": "https://polyfork.dev/licensing",
+    "animations": [
+      {
+        "name": "tick",
+        "channels": 12
+      }
+    ]
+  },
+  {
+    "id": "straw-bale-56facd",
+    "title": "Straw bale",
+    "local": "straw-bale-56facd.glb",
+    "bytes": 86168,
+    "source": "https://polyfork.dev/cdn/straw-bale-56facd.glb",
+    "page": "https://polyfork.dev/asset/straw-bale-56facd",
+    "size_m": {
+      "x": 1.3,
+      "y": 1,
+      "z": 1.3
+    },
+    "origin_y": 0,
+    "nodes": [
+      "straw-bale",
+      "straw-bale-body"
+    ],
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files); Polyfork end-product license",
+    "license_url": "https://polyfork.dev/licensing",
+    "animations": []
+  },
+  {
+    "id": "low-stone-wall-8a8ea3",
+    "title": "Low Stone Wall",
+    "local": "low-stone-wall-8a8ea3.glb",
+    "bytes": 92620,
+    "source": "https://polyfork.dev/cdn/low-stone-wall-8a8ea3.glb",
+    "page": "https://polyfork.dev/asset/low-stone-wall-8a8ea3",
+    "size_m": {
+      "x": 2,
+      "y": 0.68,
+      "z": 0.38
+    },
+    "origin_y": 0,
+    "nodes": [
+      "low-stone-wall",
+      "stone-wall"
+    ],
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files); Polyfork end-product license",
+    "license_url": "https://polyfork.dev/licensing",
+    "animations": []
+  },
+  {
+    "id": "arched-foot-bridge-0da34f",
+    "title": "Arched Foot Bridge",
+    "local": "arched-foot-bridge-0da34f.glb",
+    "bytes": 75544,
+    "source": "https://polyfork.dev/cdn/arched-foot-bridge-0da34f.glb",
+    "page": "https://polyfork.dev/asset/arched-foot-bridge-0da34f",
+    "size_m": {
+      "x": 3.5,
+      "y": 1.45,
+      "z": 1.4
+    },
+    "origin_y": 0,
+    "nodes": [
+      "arched-foot-bridge",
+      "bridge"
+    ],
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files); Polyfork end-product license",
+    "license_url": "https://polyfork.dev/licensing",
+    "animations": []
+  },
+  {
+    "id": "wheat-plant-7f29a1",
+    "title": "Wheat Plant",
+    "local": "wheat-plant-7f29a1.glb",
+    "bytes": 50092,
+    "source": "https://polyfork.dev/cdn/wheat-plant-7f29a1.glb",
+    "page": "https://polyfork.dev/asset/wheat-plant-7f29a1",
+    "size_m": {
+      "x": 0.36,
+      "y": 0.9,
+      "z": 0.18
+    },
+    "origin_y": 0,
+    "nodes": [
+      "wheat-plant",
+      "yield",
+      "yield-0",
+      "yield-0-mesh",
+      "yield-1",
+      "yield-1-mesh",
+      "yield-2",
+      "yield-2-mesh",
+      "wheat-plant-mesh"
+    ],
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files); Polyfork end-product license",
+    "license_url": "https://polyfork.dev/licensing",
+    "animations": []
+  },
+  {
+    "id": "farm-lantern-747dc8",
+    "title": "Farm Lantern",
+    "local": "farm-lantern-747dc8.glb",
+    "bytes": 76108,
+    "source": "https://polyfork.dev/cdn/farm-lantern-747dc8.glb",
+    "page": "https://polyfork.dev/asset/farm-lantern-747dc8",
+    "size_m": {
+      "x": 0.15,
+      "y": 0.35,
+      "z": 0.15
+    },
+    "origin_y": 0,
+    "nodes": [
+      "farm-lantern",
+      "",
+      "glass",
+      "",
+      "hoop",
+      ""
+    ],
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files); Polyfork end-product license",
+    "license_url": "https://polyfork.dev/licensing",
+    "animations": []
+  },
+  {
+    "id": "wheelbarrow-0f8406",
+    "title": "Wheelbarrow",
+    "local": "wheelbarrow-0f8406.glb",
+    "bytes": 65096,
+    "sha256": "7e9178ffeb169c7726198125523dfa1dbe5ac001820802d824ad88bc06e0a6eb",
+    "source": "https://polyfork.dev/cdn/wheelbarrow-0f8406.glb",
+    "page": "https://polyfork.dev/asset/wheelbarrow-0f8406",
+    "size_m": {
+      "x": 0.54,
+      "y": 0.75,
+      "z": 1.3
+    },
+    "origin_y": 0,
+    "triangles": 556,
+    "nodes": [
+      "wheelbarrow",
+      "barrow-body",
+      "wheel",
+      "wheel-mesh"
+    ],
+    "node_transforms": [
+      {
+        "name": "wheelbarrow"
+      },
+      {
+        "name": "barrow-body"
+      },
+      {
+        "name": "wheel",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0.14488887394336025,
+          0.62,
+          1
+        ]
+      },
+      {
+        "name": "wheel-mesh"
+      }
+    ],
+    "animations": [],
+    "mesh_count": 2,
+    "materials": 1,
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files)",
+    "license_url": "https://polyfork.dev/licensing",
+    "modifications": "Original GLB unchanged. Runtime may scale, recolor, rotate and animate authored pivots.",
+    "rigged_parts": {
+      "wheel": {
+        "axis": "x",
+        "range_degrees": [
+          0,
+          150
+        ]
+      }
+    },
+    "rig_source": "https://polyfork.dev/api/assets/wheelbarrow-0f8406"
+  },
+  {
+    "id": "watering-can-b22758",
+    "title": "Watering Can",
+    "local": "watering-can-b22758.glb",
+    "bytes": 59020,
+    "sha256": "05a36353742c5528bc37fe1dfd88b8cf726f4965289e7ba274722adce44096e0",
+    "source": "https://polyfork.dev/cdn/watering-can-b22758.glb",
+    "page": "https://polyfork.dev/asset/watering-can-b22758",
+    "size_m": {
+      "x": 0.18,
+      "y": 0.35,
+      "z": 0.46
+    },
+    "origin_y": 0,
+    "triangles": 492,
+    "nodes": [
+      "watering-can",
+      "can",
+      "handle",
+      "handle-strap",
+      "rose",
+      "rose-head"
+    ],
+    "node_transforms": [
+      {
+        "name": "watering-can"
+      },
+      {
+        "name": "can"
+      },
+      {
+        "name": "handle",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0.256,
+          -0.0765,
+          1
+        ]
+      },
+      {
+        "name": "handle-strap"
+      },
+      {
+        "name": "rose",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0.7431448254773942,
+          -0.6691306063588582,
+          0,
+          0,
+          0.6691306063588582,
+          0.7431448254773942,
+          0,
+          0,
+          0.2219222149197671,
+          0.1841116132890972,
+          1
+        ]
+      },
+      {
+        "name": "rose-head"
+      }
+    ],
+    "animations": [],
+    "mesh_count": 3,
+    "materials": 1,
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files)",
+    "license_url": "https://polyfork.dev/licensing",
+    "modifications": "Original GLB unchanged. Runtime may scale, recolor, rotate and animate authored pivots.",
+    "rigged_parts": {
+      "handle": {
+        "axis": "x",
+        "range_degrees": [
+          0,
+          62
+        ]
+      }
+    },
+    "rig_source": "https://polyfork.dev/api/assets/watering-can-b22758"
+  },
+  {
+    "id": "hand-water-pump-448037",
+    "title": "Hand Water Pump",
+    "local": "hand-water-pump-448037.glb",
+    "bytes": 74072,
+    "sha256": "061fa73754608cdcfd5181f9d9e4a9ad95d402b44ef6159de8a37a9c4b85e7f4",
+    "source": "https://polyfork.dev/cdn/hand-water-pump-448037.glb",
+    "page": "https://polyfork.dev/asset/hand-water-pump-448037",
+    "size_m": {
+      "x": 0.94,
+      "y": 1.21,
+      "z": 0.9
+    },
+    "origin_y": 0,
+    "triangles": 626,
+    "nodes": [
+      "hand-water-pump",
+      "",
+      "basin",
+      "",
+      "handle",
+      ""
+    ],
+    "node_transforms": [
+      {
+        "name": "hand-water-pump"
+      },
+      {},
+      {
+        "name": "basin",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0.235,
+          0.035,
+          0,
+          1
+        ]
+      },
+      {},
+      {
+        "name": "handle",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -0.15,
+          1.035,
+          0,
+          1
+        ]
+      },
+      {}
+    ],
+    "animations": [],
+    "mesh_count": 3,
+    "materials": 1,
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files)",
+    "license_url": "https://polyfork.dev/licensing",
+    "modifications": "Original GLB unchanged. Runtime may scale, recolor, rotate and animate authored pivots.",
+    "rigged_parts": {
+      "handle": {
+        "axis": "z",
+        "range_degrees": [
+          0,
+          14
+        ]
+      }
+    },
+    "rig_source": "https://polyfork.dev/api/assets/hand-water-pump-448037"
+  },
+  {
+    "id": "grain-sack-401d96",
+    "title": "Grain Sack",
+    "local": "grain-sack-401d96.glb",
+    "bytes": 52800,
+    "sha256": "8ce27b979ac959361c659085b4befc57c44e4bc42881570c5eaf16b48d7cc58b",
+    "source": "https://polyfork.dev/cdn/grain-sack-401d96.glb",
+    "page": "https://polyfork.dev/asset/grain-sack-401d96",
+    "size_m": {
+      "x": 0.58,
+      "y": 0.73,
+      "z": 0.55
+    },
+    "origin_y": 0,
+    "triangles": 448,
+    "nodes": [
+      "grain-sack",
+      "grain-sack-mesh"
+    ],
+    "node_transforms": [
+      {
+        "name": "grain-sack"
+      },
+      {
+        "name": "grain-sack-mesh"
+      }
+    ],
+    "animations": [],
+    "mesh_count": 1,
+    "materials": 1,
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files)",
+    "license_url": "https://polyfork.dev/licensing",
+    "modifications": "Original GLB unchanged. Runtime may scale, recolor, rotate and animate authored pivots."
+  },
+  {
+    "id": "stream-water-wheel-ea2d68",
+    "title": "Stream Water Wheel",
+    "local": "stream-water-wheel-ea2d68.glb",
+    "bytes": 86816,
+    "sha256": "cd32861a961f40f64f51895ba035ac079bbe0b87aab60bb12f1d51d20387db14",
+    "source": "https://polyfork.dev/cdn/stream-water-wheel-ea2d68.glb",
+    "page": "https://polyfork.dev/asset/stream-water-wheel-ea2d68",
+    "size_m": {
+      "x": 4,
+      "y": 3.47,
+      "z": 2.5
+    },
+    "origin_y": 0,
+    "triangles": 712,
+    "nodes": [
+      "stream-water-wheel",
+      "mill-frame",
+      "wheel",
+      "wheel-mesh"
+    ],
+    "node_transforms": [
+      {
+        "name": "stream-water-wheel",
+        "extras": {
+          "tickLoop": 9
+        }
+      },
+      {
+        "name": "mill-frame"
+      },
+      {
+        "name": "wheel",
+        "translation": [
+          -0.5,
+          2.04658477444273,
+          0
+        ]
+      },
+      {
+        "name": "wheel-mesh"
+      }
+    ],
+    "animations": [
+      {
+        "name": "tick",
+        "channels": 1
+      }
+    ],
+    "mesh_count": 2,
+    "materials": 1,
+    "credit": "Polyfork / Lucas Martinic",
+    "license": "CC BY 4.0 (free mesh files)",
+    "license_url": "https://polyfork.dev/licensing",
+    "modifications": "Original GLB unchanged. Runtime may scale, recolor, rotate and animate authored pivots.",
+    "rigged_parts": {
+      "wheel": {
+        "axis": "z",
+        "continuous": true,
+        "period_seconds": 9
+      }
+    },
+    "rig_source": "https://polyfork.dev/api/assets/stream-water-wheel-ea2d68"
+  },
+  {
+    "id": "wooden-barrel-6afab0",
+    "title": "Wooden Barrel",
+    "local": "wooden-barrel-6afab0.glb",
+    "bytes": 93900,
+    "source": "https://polyfork.dev/cdn/wooden-barrel-6afab0.glb",
+    "page": "https://polyfork.dev/asset/wooden-barrel-6afab0",
+    "size_m": {
+      "x": 0.64,
+      "y": 0.98,
+      "z": 0.79
+    },
+    "origin_y": 0,
+    "credit": "Wooden Barrel by Polyfork (https://polyfork.dev/asset/wooden-barrel-6afab0), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "07b11088b4a7e9ce1a2dc4269ba773c53dc53ba35f1dba1c1d9847ba4f1938b1",
+    "animations": []
+  },
+  {
+    "id": "split-log-bench-289780",
+    "title": "Split-Log Bench",
+    "local": "split-log-bench-289780.glb",
+    "bytes": 79924,
+    "source": "https://polyfork.dev/cdn/split-log-bench-289780.glb",
+    "page": "https://polyfork.dev/asset/split-log-bench-289780",
+    "size_m": {
+      "x": 2,
+      "y": 0.45,
+      "z": 0.52
+    },
+    "origin_y": 0,
+    "credit": "Split-Log Bench by Polyfork (https://polyfork.dev/asset/split-log-bench-289780), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "62c8f1dba0ea07adf5bc4f659d1edb83ebd995df19be9b38cdb950e9a3d943da",
+    "animations": []
+  },
+  {
+    "id": "kete-reed-basket-6ca36c",
+    "title": "Kete Reed Basket",
+    "local": "kete-reed-basket-6ca36c.glb",
+    "bytes": 116544,
+    "source": "https://polyfork.dev/cdn/kete-reed-basket-6ca36c.glb",
+    "page": "https://polyfork.dev/asset/kete-reed-basket-6ca36c",
+    "size_m": {
+      "x": 0.45,
+      "y": 0.41,
+      "z": 0.22
+    },
+    "origin_y": 0,
+    "credit": "Kete Reed Basket by Polyfork (https://polyfork.dev/asset/kete-reed-basket-6ca36c), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "349987a73e976fdb99a9d915983ec5dc50d99a9a6cd0f5ba6857ed0aa09f4fad",
+    "animations": [
+      "tick"
+    ]
+  },
+  {
+    "id": "farm-dog-723730",
+    "title": "Farm Dog",
+    "local": "farm-dog-723730.glb",
+    "bytes": 1386132,
+    "source": "https://polyfork.dev/cdn/farm-dog-723730.glb",
+    "page": "https://polyfork.dev/asset/farm-dog-723730",
+    "size_m": {
+      "x": 0.33,
+      "y": 0.79,
+      "z": 1.2
+    },
+    "origin_y": 0,
+    "credit": "Farm Dog by Polyfork (https://polyfork.dev/asset/farm-dog-723730), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "0944a0d946e9d34e089b654d4cfe2815413c50e0b5c44487dcee42030777374b",
+    "animations": [
+      "Walk",
+      "Idle",
+      "Run"
+    ]
+  },
+  {
+    "id": "farmer-363820",
+    "title": "Farmer",
+    "local": "farmer-363820.glb",
+    "source": "https://polyfork.dev/cdn/farmer-363820.glb",
+    "page": "https://polyfork.dev/asset/farmer-363820",
+    "size_m": {
+      "x": 1.67,
+      "y": 1.86,
+      "z": 0.91
+    },
+    "origin_y": 0,
+    "credit": "Farmer by Polyfork (https://polyfork.dev/asset/farmer-363820), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "bytes": 833804,
+    "sha256": "20e8f0e7e0a8de325aaf21e7c183bb4bd0e09947d2a991d799a25d77f30360dc",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run"
+    ]
+  },
+  {
+    "id": "farmer-304a43",
+    "title": "Farmer",
+    "local": "farmer-304a43.glb",
+    "source": "https://polyfork.dev/cdn/farmer-304a43.glb",
+    "page": "https://polyfork.dev/asset/farmer-304a43",
+    "size_m": {
+      "x": 1.69,
+      "y": 1.74,
+      "z": 0.48
+    },
+    "origin_y": 0,
+    "credit": "Farmer by Polyfork (https://polyfork.dev/asset/farmer-304a43), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "bytes": 1028844,
+    "sha256": "8e3ea8312d167b0ab47de87fe8f840512929f2695e01efffb406e3ea8015715c",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run"
+    ]
+  },
+  {
+    "id": "oak-tree-50ee7c",
+    "title": "Oak Tree",
+    "local": "oak-tree-50ee7c.glb",
+    "source": "https://polyfork.dev/cdn/oak-tree-50ee7c.glb",
+    "page": "https://polyfork.dev/asset/oak-tree-50ee7c",
+    "size_m": {
+      "x": 5.14,
+      "y": 6.17,
+      "z": 4.22
+    },
+    "origin_y": 0,
+    "credit": "Oak Tree by Polyfork (https://polyfork.dev/asset/oak-tree-50ee7c), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "bytes": 79932,
+    "sha256": "5e432f955eae387a5e7a10fa1168de9136318d3e588d34f544af2f6a1cc7a340",
+    "animations": []
+  },
+  {
+    "id": "birch-tree-181b33",
+    "title": "Birch Tree",
+    "local": "birch-tree-181b33.glb",
+    "source": "https://polyfork.dev/cdn/birch-tree-181b33.glb",
+    "page": "https://polyfork.dev/asset/birch-tree-181b33",
+    "size_m": {
+      "x": 3.01,
+      "y": 6.49,
+      "z": 2.1
+    },
+    "origin_y": 0,
+    "credit": "Birch Tree by Polyfork (https://polyfork.dev/asset/birch-tree-181b33), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "bytes": 72308,
+    "sha256": "efd4813338b7ae46a429b182e2c632490b6b2113c5654a9a5e8277a639c13de8",
+    "animations": []
+  },
+  {
+    "id": "grass-tuft-62e90c",
+    "title": "Grass tuft",
+    "local": "grass-tuft-62e90c.glb",
+    "source": "https://polyfork.dev/cdn/grass-tuft-62e90c.glb",
+    "page": "https://polyfork.dev/asset/grass-tuft-62e90c",
+    "size_m": {
+      "x": 0.34,
+      "y": 0.3,
+      "z": 0.28
+    },
+    "origin_y": 0,
+    "credit": "Grass tuft by Polyfork (https://polyfork.dev/asset/grass-tuft-62e90c), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "bytes": 62396,
+    "sha256": "92361dfda5917399dc5ebc1c4184d89354209e64c55ad3b34a50bfee60945c8e",
+    "animations": []
+  },
+  {
+    "id": "japanese-maple-d2fb29",
+    "title": "Japanese Maple",
+    "local": "japanese-maple-d2fb29.glb",
+    "source": "https://polyfork.dev/cdn/japanese-maple-d2fb29.glb",
+    "page": "https://polyfork.dev/asset/japanese-maple-d2fb29",
+    "size_m": {
+      "x": 4.47,
+      "y": 2.99,
+      "z": 3.99
+    },
+    "origin_y": 0,
+    "credit": "Japanese Maple by Polyfork (https://polyfork.dev/asset/japanese-maple-d2fb29), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "bytes": 140376,
+    "sha256": "7b643f9035bb33108b84bafd1db70894b49f480be7164db3f603df429686c8fc",
+    "animations": [
+      "tick"
+    ]
+  },
+  {
+    "id": "olive-tree-3cb4a4",
+    "title": "Olive Tree",
+    "local": "olive-tree-3cb4a4.glb",
+    "source": "https://polyfork.dev/cdn/olive-tree-3cb4a4.glb",
+    "page": "https://polyfork.dev/asset/olive-tree-3cb4a4",
+    "size_m": {
+      "x": 5.49,
+      "y": 3.93,
+      "z": 3.43
+    },
+    "origin_y": 0,
+    "credit": "Olive Tree by Polyfork (https://polyfork.dev/asset/olive-tree-3cb4a4), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "bytes": 136924,
+    "sha256": "88d26a4ef3f6efdcfd4e0c5f03c32395f70806d2fb6953a0c6f3acc28ec1c99d",
+    "animations": [
+      "tick"
+    ]
+  }
+]
